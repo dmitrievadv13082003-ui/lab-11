@@ -1,0 +1,7 @@
+{
+  "name": "lab-11-es6-react", "version": "1.0.0", "private": true,
+  "description": "Лабораторная работа 11: ES6 и React.js, задания 1–10",
+  "scripts": {"build": "node build.cjs", "start": "node server.cjs"},
+  "dependencies": {"react": "17.0.2", "react-dom": "17.0.2"},
+  "devDependencies": {"esbuild": "0.25.0"}
+}

@@ -1,0 +1,13 @@
+PASS task 1: rendered and requirements checked
+PASS task 2: rendered and requirements checked
+PASS task 3: rendered and requirements checked
+PASS task 4: rendered and requirements checked
+PASS task 5: rendered and requirements checked
+PASS task 6: rendered and requirements checked
+PASS task 7: rendered and requirements checked
+PASS task 8: rendered and requirements checked
+PASS task 9: rendered and requirements checked
+PASS task 10: rendered and requirements checked
+PASS greeting boundaries: 00, 11, 12, 17, 18, 23
+PASS mobile viewport 390px: all 10 tasks, no horizontal overflow
+PASS no JavaScript errors; tested offline via file://
